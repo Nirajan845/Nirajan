@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!--navigation bar html-->
+<nav>
+<div class="logo">MyPortfolio</div>
+
+<ul id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div>
+<button class="toggle-btn" onclick="toggleDark()">Mode</button>
+<span class="menu-toggle" onclick="toggleMenu()">☰</span>
+</div>
+</nav>
+
+
+<!--hero section-->
+<section class="hero" id="home">
+<div class="hero-text">
+<h1>Hello I'm <span>Nirajan Karki</span></h1>
+<p>Studing Electronics, Communication And Information Engineering</p>
+</div>
+
+<img src="bg_img.jpeg" alt="profile">
+</section>
+
+
+<!--About section with image-->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="user.jpeg">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p class="para">I am currently chasing  my Bachelor’s degree in Electronics, Communication, and Information Engineering at the National College of Engineering. As a student in this multidisciplinary field, I am building a strong foundation in electronic systems, communication technologies, and information processing while continuously exploring how hardware and software intersect in modern engineering solutions. My academic journey has helped me develop analytical thinking, problem-solving skills, and a deep curiosity about emerging technologies that shape today’s digital world.
+
+                Alongside my coursework, I enjoy applying theoretical concepts to practical projects, experiments, and self-driven learning. I am particularly interested in areas such as embedded systems, signal processing, networking, and web technologies, where engineering principles meet real-world applications. I believe in learning by doing, and I actively seek opportunities to improve my technical skills through hands-on projects, collaboration, and continuous practice.
+
+                I am motivated, adaptable, and eager to grow as an engineer while contributing meaningfully to innovative and impactful solutions. With a strong passion for technology and a commitment to lifelong learning, I aim to build a career that combines engineering knowledge, creativity, and practical problem-solving to address real-world challenges.</p>
+
+                <div class="tab-titles">
+            
+                    
+                    <p class="tab-links active-link" onclick="opentab('education')">Education</p>
+                </div>
+                
+              
+                <div class="tab-contents active-tab" id="education">
+                    <ul>
+                        <li><span>2080-present</span><br><p class="cntd">National Collage of Engineering</p></li>
+                        <li><span>2078-2080</span><br><p class="cntd">Reliance International Academy</p></li>
+                        <li><span>2072-2078</span><br><p class="cntd">Sainik Awasiya Mahavidhyalaya</p></li>
+                    </ul>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- <section class="about" id="about">
+<img src="https://via.placeholder.com/400" alt="">
+<div>
+<h2>About Me</h2>
+<p>I am currently pursuing my Bachelor’s degree in Electronics, Communication, and Information Engineering at the National College of Engineering. As a student in this multidisciplinary field, I am building a strong foundation in electronic systems, communication technologies, and information processing while continuously exploring how hardware and software intersect in modern engineering solutions. My academic journey has helped me develop analytical thinking, problem-solving skills, and a deep curiosity about emerging technologies that shape today’s digital world.
+
+Alongside my coursework, I enjoy applying theoretical concepts to practical projects, experiments, and self-driven learning. I am particularly interested in areas such as embedded systems, signal processing, networking, and web technologies, where engineering principles meet real-world applications. I believe in learning by doing, and I actively seek opportunities to improve my technical skills through hands-on projects, collaboration, and continuous practice.
+
+I am motivated, adaptable, and eager to grow as an engineer while contributing meaningfully to innovative and impactful solutions. With a strong passion for technology and a commitment to lifelong learning, I aim to build a career that combines engineering knowledge, creativity, and practical problem-solving to address real-world challenges.</p>
+</div>
+</section>  -->
+
+<!-- html code for skills section-->
+ 
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>HTML</h3>
+<p>Expert in semantic markup and accessibility.</p>
+</div>
+
+<div class="skill-card">
+<h3>CSS</h3>
+<p>Responsive design and animations.</p>
+</div>
+
+<div class="skill-card">
+<h3>JavaScript</h3>
+<p>Interactive web applications and logic.</p>
+</div>
+
+
+
+</div>
+</section>
+
+<!--html code for project section-->
+
+<section id="projects">
+<h2>Projects</h2>
+
+
+
+<div class="projects-grid">
+
+
+
+<div class="project web">
+<img src="e_commerce.png">
+<div class="project-content">
+<h3>E-commerce</h3>
+<p>Online shopping platform.</p>
+</div>
+</div>
+
+<div class="project web">
+<img src="video.jpeg">
+<div class="project-content">
+<h3>Video Editing</h3>
+<p>Some video editings</p>
+</div>
+</div>
+
+<div class="project web">
+<img src="gaming.jpeg">
+<div class="project-content">
+<h3>Gaming Streaming</h3>
+<p>Streams on gamings</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!--Gallery section html code-->
+<section>
+<h2>Gallery</h2>
+
+<div class="gallery-grid">
+<img src="g1.jpeg">
+<img src="g2.jpeg">
+<img src="g3.jpeg">
+<img src="g4.jpeg">
+</div>
+
+</section>
+
+<!--contact form-->
+
+<section class="contact" id="contact">
+<h2>Contact Me</h2>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email" required>
+<textarea rows="5" placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Nirajan Karki| Portfolio</p>
+</footer>
+
+
+
+</body>
